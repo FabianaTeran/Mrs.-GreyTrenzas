@@ -1,0 +1,12 @@
+# Archivos de configuracion con contrasenas y claves
+config-bd.env
+.env
+ claves-secretas.txt
+
+# Carpetas pesadas de dependencias
+node_modules/
+dist/
+
+# Archivos temporales de sistemas operativos
+.DS_Store
+Thumbs.db
